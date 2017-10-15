@@ -4,7 +4,7 @@ Welcome to the FLUME-KAFKA-SPARK-STREAMING wiki!
 
 flume-ng agent --name <agent name> --conf /home/shubhaprasadsamal/sparkstreaming/ --conf-file <config file name>
 
-### Trigger Flume with a Basic Example:
+### Trigger Flume with a Basic (one-to-one) data flow model:
 
 >> Problem Statement - One Source connect with one channel type Memory which is connect to one sink type logger
 
