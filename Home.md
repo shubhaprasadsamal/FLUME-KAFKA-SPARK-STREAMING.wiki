@@ -45,4 +45,8 @@ Hello Shitansu
 
 Good Morning
 
+### Trigger Flume with a Multiplexing (one-to-many) data flow model:
+
+>> Problem Statement - One source connect with two different channels (File & Memory) which is again connected with two different sink(HDFS & Logger)
+
 
