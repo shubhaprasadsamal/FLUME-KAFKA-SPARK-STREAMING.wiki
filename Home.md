@@ -6,7 +6,7 @@ flume-ng agent --name <agent name> --conf /home/shubhaprasadsamal/sparkstreaming
 
 ### Trigger Flume with a Basic (one-to-one) data flow model:
 
->> Problem Statement - One Source connect with one channel type Memory which is connect to one sink type logger
+>> Problem Statement - One Source (NetCat) connect with one channel type Memory which is connect to one sink type logger
 
 vi example.conf
 
@@ -47,6 +47,6 @@ Good Morning
 
 ### Trigger Flume with a Multiplexing (one-to-many) data flow model:
 
->> Problem Statement - One source connect with two different channels (File & Memory) which is again connected with two different sink (HDFS & Logger)
+>> Problem Statement - One source (exec) connect with two different channels (File & Memory) which is again connected with two different sink (HDFS & Logger)
 
 
