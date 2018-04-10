@@ -18,20 +18,29 @@ a1.sinks = k1
 a1.channels = c1
 
 # Describe/configure the source
+
 a1.sources.r1.type = netcat
+
 a1.sources.r1.bind = gw01.itversity.com
+
 a1.sources.r1.port = 44444
 
 # Describe the sink
+
 a1.sinks.k1.type = logger
 
 # Use a channel which buffers events in memory
+
 a1.channels.c1.type = memory
+
 a1.channels.c1.capacity = 1000
+
 a1.channels.c1.transactionCapacity = 100
 
 # Bind the source and sink to the channel
+
 a1.sources.r1.channels = c1
+
 a1.sinks.k1.channel = c1
 
 
@@ -52,16 +61,21 @@ Good Morning
 >> Problem Statement - One source (exec) connect with two different channels (File & Memory) which is again connected with two different sink (HDFS & Logger)
 
 a1.source = src
+
 a1.sink = (snk1,snk2)
+
 a1.channel = (chnl1,chnl2)
 
 # Source Properties
+
 a1.source.src.type = exec
+
 a1.source.src.command = tail -F /opt/gen_logs/logs/access.log
 
 # Sink Properties
 
 a1.sink.snk1.type = hdfs
+
 a1.sink.snk1.hdfs.path = hdfs://nn01.itversity.com:8020/user/shubhaprasadsamal/sparkstreaming/flume
 
 a1.sink.snk2.type = logger
@@ -69,21 +83,29 @@ a1.sink.snk2.type = logger
 # Channel Properties
 
 a1.channel.chnl1.type = file
+
 a1.channel.chnl1.capacity = 1000
+
 a1.channel.chnl1.transactionCapacity = 100
 
+
+
 a1.channel.chnl2.type = memory
+
 a1.channel.chnl2.capacity = 1000
+
 a1.channel.chnl2.transactionCapacity = 100
 
 # Source Channel connection
 
 a1.source.src.channels = chnl1
+
 a1.source.src.channels = chnl2
 
 # Sink Channel Connection
 
 a1.sink.snk1.channel = chnl1
+
 a1.sink.snk2.channel = chnl2
 
 ### Error:
