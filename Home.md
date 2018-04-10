@@ -12,7 +12,9 @@ vi example.conf
 
 # Name the components on this agent
 a1.sources = r1
+
 a1.sinks = k1
+
 a1.channels = c1
 
 # Describe/configure the source
